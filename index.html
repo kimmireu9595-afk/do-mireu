@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>mire Todo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div class="brand">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <h1 class="brand__title">mire</h1>
+        </div>
+        <p class="brand__subtitle">연두색 감성의 간단한 할일 리스트</p>
+      </header>
+
+      <section class="panel">
+        <form id="todo-form" class="todo-form" autocomplete="off">
+          <label class="sr-only" for="todo-input">할일 입력</label>
+          <input
+            id="todo-input"
+            name="todo"
+            type="text"
+            placeholder="할일을 입력하세요"
+            maxlength="120"
+            required
+          />
+          <button type="submit">추가</button>
+        </form>
+
+        <div class="list-header">
+          <h2>할일</h2>
+          <span id="todo-count" class="count">0</span>
+        </div>
+
+        <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
